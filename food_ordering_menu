@@ -16,44 +16,38 @@ int main()
 
     switch (choice)
     {
-        case 1:
-            price = 250;
-            break;
+    case 1:
+        price = 250;
+        printf("Item: Pizza\n");
+        break;
 
-        case 2:
-            price = 100;
-            break;
+    case 2:
+        price = 100;
+        printf("Item: Burger\n");
+        break;
 
-        case 3:
-            price = 80;
-            break;
+    case 3:
+        price = 80;
+        printf("Item: Sandwich\n");
+        break;
 
-        case 4:
-            price = 150;
-            break;
+    case 4:
+        price = 150;
+        printf("Item: Pasta\n");
+        break;
 
-        case 5:
-            price = 50;
-            break;
+    case 5:
+        price = 50;
+        printf("Item: Ice Cream\n");
+        break;
 
-        default:
-            printf("Invalid choice!\n");
-            return 0;
+    default:
+        printf("Invalid choice!\n");
+        return 0;
     }
 
     printf("Enter quantity: ");
     scanf("%d", &quantity);
-
-    if (choice == 1)
-        printf("Item: Pizza\n");
-    else if (choice == 2)
-        printf("Item: Burger\n");
-    else if (choice == 3)
-        printf("Item: Sandwich\n");
-    else if (choice == 4)
-        printf("Item: Pasta\n");
-    else
-        printf("Item: Ice Cream\n");
 
     printf("Price per item: Rs. %d\n", price);
     printf("Quantity: %d\n", quantity);
@@ -61,4 +55,3 @@ int main()
 
     return 0;
 }
-
