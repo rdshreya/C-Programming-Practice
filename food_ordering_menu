@@ -1,8 +1,8 @@
 #include <stdio.h>
+
 int main()
 {
     int choice, quantity, price;
-    char item[20];
 
     printf("====== FOOD MENU ======\n");
     printf("1. Pizza\n");
@@ -14,34 +14,26 @@ int main()
     printf("Enter your choice: ");
     scanf("%d", &choice);
 
-    printf("Enter quantity: ");
-    scanf("%d", &quantity);
-
     switch (choice)
     {
         case 1:
             price = 250;
-            printf("Item: %s\n", "Pizza");
             break;
 
         case 2:
             price = 100;
-            printf("Item: %s\n", "Burger");
             break;
 
         case 3:
             price = 80;
-            printf("Item: %s\n", "Sandwich");
             break;
 
         case 4:
             price = 150;
-            printf("Item: %s\n", "Pasta");
             break;
 
         case 5:
             price = 50;
-            printf("Item: %s\n", "Ice Cream");
             break;
 
         default:
@@ -49,10 +41,24 @@ int main()
             return 0;
     }
 
-    printf("\nItem: %s\n", item);
+    printf("Enter quantity: ");
+    scanf("%d", &quantity);
+
+    if (choice == 1)
+        printf("Item: Pizza\n");
+    else if (choice == 2)
+        printf("Item: Burger\n");
+    else if (choice == 3)
+        printf("Item: Sandwich\n");
+    else if (choice == 4)
+        printf("Item: Pasta\n");
+    else
+        printf("Item: Ice Cream\n");
+
     printf("Price per item: Rs. %d\n", price);
     printf("Quantity: %d\n", quantity);
     printf("Total Amount: Rs. %d\n", price * quantity);
 
     return 0;
 }
+
